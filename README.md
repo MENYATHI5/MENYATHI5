@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 # I’m Mbuyelo E. Nyathi  
 
 ##  Introduction  
@@ -70,4 +70,3 @@ Incident Response & Disaster Recovery Planning
 - Phone: [0789599275](tel:0789599275)  
 - LinkedIn: [linkedin.com/in/mbuyelo-nyathi](https://www.linkedin.com/in/mbuyelo-nyathi/)  
 
--->

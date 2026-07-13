@@ -3,7 +3,16 @@
 
 # I’m Mbuyelo E. Nyathi  
 
-## Introduction2 3**Name:** Mbuyelo E. Nyathi4 5**Professional Profile:** Cybersecurity Professional with a background in Software Development and a strong interest in protecting digital systems, managing cyber risks, and helping organizations strengthen their security posture.6 7**Areas of Interest:**8- Cybersecurity9- Threat Analysis10- Security Risk Management11- Artificial Intelligence12- Secure Software Development13- Cloud Technologies
+## Introduction
+**Name:** Mbuyelo E. Nyathi
+**Professional Profile:** Cybersecurity Professional with a background in Software Development and a strong interest in protecting digital systems, managing cyber risks, and helping organizations strengthen their security posture. 
+**Areas of Interest:**
+- Cybersecurity
+- Threat Analysis1
+- Security Risk Management
+- Artificial Intelligence
+- Secure Software Development
+- Cloud Technologies
 ---
 
   ## Professional Statement

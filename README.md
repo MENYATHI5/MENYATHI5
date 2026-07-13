@@ -5,6 +5,7 @@
 
 ## Introduction
 **Name:** Mbuyelo E. Nyathi
+
 **Professional Profile:** Cybersecurity Professional with a background in Software Development and a strong interest in protecting digital systems, managing cyber risks, and helping organizations strengthen their security posture. 
 **Areas of Interest:**
 - Cybersecurity

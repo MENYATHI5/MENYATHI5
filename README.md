@@ -3,14 +3,12 @@
 
 # I’m Mbuyelo E. Nyathi  
 
-##  Introduction  
-**Name:** Mbuyelo E. Nyathi  
-**Currently Learning:** Advanced Diploma in Cybersecurity & Artificial Intelligence  
-**Specialisation:**  
-- Cybersecurity Governance, Risk & Compliance (GRC)  
-- AI‑powered SaaS development  
-- Full‑stack development (Python, Java, JavaScript, React, Node.js)  
-- Cloud & DevOps (AWS, Linux, Docker, Firebase)  
+## Introduction2 3**Name:** Mbuyelo E. Nyathi4 5**Professional Profile:** Cybersecurity Professional with a background in Software Development and a strong interest in protecting digital systems, managing cyber risks, and helping organizations strengthen their security posture.6 7**Areas of Interest:**8- Cybersecurity9- Threat Analysis10- Security Risk Management11- Artificial Intelligence12- Secure Software Development13- Cloud Technologies
+---
+
+  ## Professional Statement
+
+I am a cybersecurity professional with a background in software development and a strong foundation in cybersecurity developed through academic study, industry certifications, and continuous professional development. I am currently expanding my expertise through advanced training and practical exposure to cybersecurity concepts, including risk identification, threat analysis, and the protection of digital assets. Driven by curiosity, integrity, resilience, and a commitment to continuous learning, I aim to help organizations strengthen their security posture and navigate an evolving cyber threat landscape.
 
 ---
 
